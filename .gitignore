@@ -1,0 +1,25 @@
+# Generated lesson pages and comparison renders
+/anatomy-local/output/
+/anatomy-local/hardware-comparison/
+
+# Local dependencies and build caches
+node_modules/
+.out/
+dist/
+build/
+.cache/
+
+# Credentials and local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Scratch files and logs
+*.tmp
+*.temp
+*.log
+.hardware-review/
+.verification/
